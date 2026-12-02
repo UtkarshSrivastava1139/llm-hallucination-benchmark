@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Reference Evaluation | LLMTrust{% endblock %}
+{% block content %}
+<header class="page-header"><div><h1>Reference evaluation</h1><p class="page-description">Deterministic answer matching and response-level evidence, with errors and unclassified answers shown separately.</p></div><select class="select" id="hallucination-experiment" aria-label="Experiment"><option value="">All experiments</option></select></header>
+<section class="kpi-grid" id="analysis-kpis">
+  <div class="kpi"><span class="kpi-label">Reference mismatches</span><span class="kpi-value">--</span></div>
+  <div class="kpi"><span class="kpi-label">Abstentions</span><span class="kpi-value">--</span></div>
+  <div class="kpi"><span class="kpi-label">Errors</span><span class="kpi-value">--</span></div>
+  <div class="kpi"><span class="kpi-label">Unclassified</span><span class="kpi-value">--</span></div>
+</section>
+<section class="panel"><div id="analysis-content"><div class="empty-state"><div class="empty-state-inner"><i data-lucide="scan-search"></i><h3>No experiment selected</h3><p>Select a run from the experiments page to inspect reference matches and mismatches.</p></div></div></div></section>
+{% endblock %}
+{% block scripts %}<script src="/static/js/hallucinations.js"></script>{% endblock %}

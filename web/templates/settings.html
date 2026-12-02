@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Settings | LLMTrust{% endblock %}
+{% block content %}
+<header class="page-header"><div><h1>Settings</h1><p class="page-description">Application defaults and provider configuration status.</p></div></header>
+<section class="grid-2">
+  <div class="panel"><div class="panel-header"><h2 class="panel-title">Experiment defaults</h2></div><div class="panel-body"><div class="form-grid"><div class="field"><label for="default-temperature">Temperature</label><input class="input" id="default-temperature" type="number" value="0" step="0.1" min="0" max="2"><span class="field-help">Existing benchmark default is zero.</span></div><div class="field"><label for="default-repetitions">Repetitions</label><input class="input" id="default-repetitions" type="number" value="1" min="1" max="10"></div></div></div></div>
+  <div class="panel"><div class="panel-header"><h2 class="panel-title">Providers</h2></div><div id="settings-providers" class="panel-body"><div class="loading">Loading provider status</div></div></div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/js/settings.js"></script>{% endblock %}

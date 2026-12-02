@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}Reports | LLMTrust{% endblock %}
+{% block content %}
+<header class="page-header"><div><h1>Reports</h1><p class="page-description">Generate and download persisted benchmark exports.</p></div></header>
+<section class="panel"><div id="report-list"><div class="loading">Loading reports</div></div></section>
+{% endblock %}
+{% block scripts %}<script src="/static/js/reports.js"></script>{% endblock %}

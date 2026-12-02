@@ -1,0 +1,45 @@
+{
+    "tested_at": "2026-11-24T11:36:52.841910+00:00",
+    "provider": "openrouter",
+    "results": [
+        {
+            "model_id": "nvidia/nemotron-3.5-super-vl:free",
+            "status": "success",
+            "response": "The capital of France is Paris.",
+            "latency_seconds": 13.528,
+            "input_tokens": 32,
+            "output_tokens": 65,
+            "finish_reason": "stop",
+            "error": null,
+            "error_type": null,
+            "status_code": null,
+            "error_body": null
+        },
+        {
+            "model_id": "dots-studio/dots-3-note-preview:free",
+            "status": "success",
+            "response": "Paris is the capital of France.",
+            "latency_seconds": 3.033,
+            "input_tokens": 29,
+            "output_tokens": 159,
+            "finish_reason": "stop",
+            "error": null,
+            "error_type": null,
+            "status_code": null,
+            "error_body": null
+        },
+        {
+            "model_id": "nvidia/nemotron-3.5-lightning:free",
+            "status": "success",
+            "response": "The capital of France is Paris.",
+            "latency_seconds": 2.056,
+            "input_tokens": 32,
+            "output_tokens": 145,
+            "finish_reason": "stop",
+            "error": null,
+            "error_type": null,
+            "status_code": null,
+            "error_body": null
+        }
+    ]
+}

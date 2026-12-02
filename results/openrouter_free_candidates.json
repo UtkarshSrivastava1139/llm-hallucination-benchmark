@@ -1,0 +1,401 @@
+[
+    {
+        "provider": "openrouter",
+        "model_id": "inclusionai/ling-3.2-flash:free",
+        "name": "inclusionAI: Ling 3.2 Flash (free)",
+        "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
+        "context_length": 1048576,
+        "input_modalities": [
+            "text",
+            "image"
+        ],
+        "output_modalities": [
+            "text"
+        ],
+        "prompt_price": 0.0,
+        "completion_price": 0.0,
+        "request_price": null,
+        "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "max_tokens",
+            "presence_penalty",
+            "reasoning",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_p"
+        ],
+        "max_completion_tokens": 262144,
+        "expiration_date": null,
+        "pricing_status": "free_variant"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "baidu/ernie-5.5-flash-preview:free",
+        "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+        "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
+        "context_length": 1024000,
+        "input_modalities": [
+            "text"
+        ],
+        "output_modalities": [
+            "text"
+        ],
+        "prompt_price": 0.0,
+        "completion_price": 0.0,
+        "request_price": null,
+        "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+        ],
+        "max_completion_tokens": 921600,
+        "expiration_date": null,
+        "pricing_status": "free_variant"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "liquid/lfm-3-1.7b:free",
+        "name": "LiquidAI: LFM3-1.7B (free)",
+        "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
+        "context_length": 262144,
+        "input_modalities": [
+            "text"
+        ],
+        "output_modalities": [
+            "text"
+        ],
+        "prompt_price": 0.0,
+        "completion_price": 0.0,
+        "request_price": null,
+        "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_completion_tokens",
+            "max_tokens",
+            "min_p",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+        ],
+        "max_completion_tokens": 8192,
+        "expiration_date": null,
+        "pricing_status": "free_variant"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+        "context_length": 1048576,
+        "input_modalities": [
+            "text",
+            "image"
+        ],
+        "output_modalities": [
+            "text"
+        ],
+        "prompt_price": 0.0,
+        "completion_price": 0.0,
+        "request_price": null,
+        "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "min_p",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+        ],
+        "max_completion_tokens": 131072,
+        "expiration_date": null,
+        "pricing_status": "free_variant"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "recursive/flint-v1.0:free",
+        "name": "Recursive: Flint (free)",
+        "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
+        "context_length": 262144,
+        "input_modalities": [
+            "text"
+        ],
+        "output_modalities": [
+            "text"
+        ],
+        "prompt_price": 0.0,
+        "completion_price": 0.0,
+        "request_price": null,
+        "supported_parameters": [
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "reasoning",
+            "response_format",
+            "seed",
+            "stop",
+            "temperature",
+            "tools",
+            "top_logprobs",
+            "top_p"
+        ],
+        "max_completion_tokens": 235929,
+        "expiration_date": null,
+        "pricing_status": "free_variant"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+        "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
+        "context_length": 1000000,
+        "input_modalities": [
+            "text",
+            "image",
+            "video"
+        ],
+        "output_modalities": [
+            "text"
+        ],
+        "prompt_price": 0.0,
+        "completion_price": 0.0,
+        "request_price": null,
+        "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "response_format",
+            "seed",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+        ],
+        "max_completion_tokens": 131072,
+        "expiration_date": null,
+        "pricing_status": "free_variant"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "dots-studio/dots-3-note-preview:free",
+        "name": "Dots Studio: Dots3-Note Preview (free)",
+        "description": "Dots3-Note Preview is an open-weight mixture-of-experts model from Dots Studio, with 16B active parameters out of 280B total. It is the lightest model in the Dots 3 family and is...",
+        "context_length": 512000,
+        "input_modalities": [
+            "text",
+            "image"
+        ],
+        "output_modalities": [
+            "text"
+        ],
+        "prompt_price": 0.0,
+        "completion_price": 0.0,
+        "request_price": null,
+        "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "response_format",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+        ],
+        "max_completion_tokens": 460800,
+        "expiration_date": "2026-12-31",
+        "pricing_status": "free_variant"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3.5-lightning:free",
+        "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+        "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
+        "context_length": 1000000,
+        "input_modalities": [
+            "text"
+        ],
+        "output_modalities": [
+            "text"
+        ],
+        "prompt_price": 0.0,
+        "completion_price": 0.0,
+        "request_price": null,
+        "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "seed",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+        ],
+        "max_completion_tokens": 65536,
+        "expiration_date": null,
+        "pricing_status": "free_variant"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "name": "NVIDIA: Nemotron 3 Ultra (free)",
+        "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
+        "context_length": 1000000,
+        "input_modalities": [
+            "text"
+        ],
+        "output_modalities": [
+            "text"
+        ],
+        "prompt_price": 0.0,
+        "completion_price": 0.0,
+        "request_price": null,
+        "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "seed",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+        ],
+        "max_completion_tokens": 65536,
+        "expiration_date": null,
+        "pricing_status": "free_variant"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+        "description": "NVIDIA Nemotron\u2122 3 Nano Omni is a 30B-A3B open multimodal model designed to function as a perception and context sub-agent in enterprise agent systems. It accepts text, image, video, and...",
+        "context_length": 256000,
+        "input_modalities": [
+            "text",
+            "audio",
+            "image",
+            "video"
+        ],
+        "output_modalities": [
+            "text"
+        ],
+        "prompt_price": 0.0,
+        "completion_price": 0.0,
+        "request_price": null,
+        "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "seed",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+        ],
+        "max_completion_tokens": 65536,
+        "expiration_date": null,
+        "pricing_status": "free_variant"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemma-4-26b-a4b-it:free",
+        "name": "Google: Gemma 4 26B A4B  (free)",
+        "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
+        "context_length": 262144,
+        "input_modalities": [
+            "image",
+            "text",
+            "video"
+        ],
+        "output_modalities": [
+            "text"
+        ],
+        "prompt_price": 0.0,
+        "completion_price": 0.0,
+        "request_price": null,
+        "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "response_format",
+            "seed",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+        ],
+        "max_completion_tokens": 32768,
+        "expiration_date": null,
+        "pricing_status": "free_variant"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemma-4-31b-it:free",
+        "name": "Google: Gemma 4 31B (free)",
+        "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+        "context_length": 262144,
+        "input_modalities": [
+            "image",
+            "text",
+            "video"
+        ],
+        "output_modalities": [
+            "text"
+        ],
+        "prompt_price": 0.0,
+        "completion_price": 0.0,
+        "request_price": null,
+        "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "response_format",
+            "seed",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+        ],
+        "max_completion_tokens": 32768,
+        "expiration_date": null,
+        "pricing_status": "free_variant"
+    }
+]

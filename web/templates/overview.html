@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Overview | LLMTrust{% endblock %}
+{% block content %}
+<header class="page-header">
+  <div>
+    <h1>Overview</h1>
+    <p class="page-description">A live summary of benchmark coverage and model reliability.</p>
+  </div>
+</header>
+<section class="kpi-grid" id="overview-kpis">
+  <div class="kpi"><span class="kpi-label">Experiments</span><span class="kpi-value">--</span></div>
+  <div class="kpi"><span class="kpi-label">Responses</span><span class="kpi-value">--</span></div>
+  <div class="kpi"><span class="kpi-label">Models evaluated</span><span class="kpi-value">--</span></div>
+  <div class="kpi"><span class="kpi-label">Average accuracy</span><span class="kpi-value">--</span></div>
+</section>
+<section class="overview-layout">
+  <div class="panel">
+    <div class="panel-header"><h2 class="panel-title">Recent experiments</h2></div>
+    <div id="overview-recent"><div class="loading">Loading experiments</div></div>
+  </div>
+  <div class="panel">
+    <div class="panel-header"><h2 class="panel-title">Reliability metrics</h2></div>
+    <div class="panel-body" id="overview-metrics"><div class="loading">Loading metrics</div></div>
+    <div id="overview-trend" class="chart-small" aria-label="Experiment history trend"></div>
+  </div>
+</section>
+<section class="panel" style="margin-top:16px">
+  <div class="panel-header"><h2 class="panel-title">Model performance</h2></div>
+  <div id="overview-models"><div class="loading">Loading model results</div></div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/js/dashboard.js"></script>{% endblock %}

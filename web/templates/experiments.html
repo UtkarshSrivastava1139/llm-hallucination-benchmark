@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block title %}Experiments | LLMTrust{% endblock %}
+{% block content %}
+<header class="page-header">
+  <div><h1>Experiments</h1><p class="page-description">Create, monitor, inspect, and resume benchmark runs.</p></div>
+  <button class="button button-primary" id="open-create-experiment" type="button"><i data-lucide="plus"></i> New experiment</button>
+</header>
+<section class="panel" id="experiment-detail" style="display:none;margin-bottom:16px">
+  <div class="panel-header"><h2 class="panel-title">Experiment detail</h2></div>
+  <div class="panel-body" id="experiment-detail-body"></div>
+</section>
+<section class="panel" id="experiment-progress-panel" hidden style="margin-bottom:16px">
+  <div class="panel-header"><h2 class="panel-title">Experiment progress</h2></div>
+  <div class="panel-body" id="experiment-progress-list" role="status" aria-live="polite"></div>
+</section>
+<section class="panel">
+  <div class="panel-header">
+    <h2 class="panel-title">Experiment history</h2>
+    <div class="toolbar">
+      <input class="input" id="experiment-search" type="search" placeholder="Search experiments" aria-label="Search experiments">
+      <select class="select" id="experiment-status" aria-label="Filter status">
+        <option value="">All statuses</option><option value="running">Running</option><option value="completed">Completed</option><option value="completed_with_errors">Completed with errors</option><option value="stopped">Stopped</option><option value="failed">Failed</option>
+      </select>
+    </div>
+  </div>
+  <div id="experiment-list"><div class="loading">Loading experiments</div></div>
+</section>
+<div class="modal" id="create-experiment-modal" role="dialog" aria-modal="true" aria-labelledby="create-experiment-title">
+  <div class="modal-card">
+    <div class="modal-header"><h2 class="panel-title" id="create-experiment-title">New experiment</h2><button class="button" id="close-create-experiment" type="button" aria-label="Close"><i data-lucide="x"></i></button></div>
+    <form id="create-experiment-form">
+      <div class="modal-body">
+        <div class="form-grid">
+          <div class="field field-wide"><label for="experiment-name">Experiment name</label><input class="input" id="experiment-name" name="name" value="LLMTrust benchmark" required></div>
+          <div class="field field-wide">
+            <label>Models <span class="text-muted">(up to 4)</span></label>
+            <div id="experiment-models">
+              <div class="toolbar experiment-model-row">
+                <select class="select" name="provider" aria-label="Provider"><option value="openrouter">OpenRouter</option><option value="nvidia">NVIDIA NIM</option><option value="groq">Groq</option><option value="gemini">Gemini</option><option value="ollama">Ollama</option></select>
+                <input class="input" name="model" list="experiment-model-catalog-0" placeholder="Search or enter model ID" aria-label="Model identifier" required>
+                <datalist id="experiment-model-catalog-0"></datalist>
+              </div>
+            </div>
+            <label class="toolbar"><input id="experiment-show-all-models" type="checkbox"> Show all models (including paid and unverified)</label>
+            <p class="field-help">Free-eligible catalog models are shown by default. This only changes the list; the free-inference policy still applies when starting an experiment.</p>
+            <button class="button" id="add-experiment-model" type="button"><i data-lucide="plus"></i> Add model</button>
+          </div>
+          <div class="field"><label for="experiment-dataset">Dataset</label><select class="select" id="experiment-dataset" name="dataset"><option value="">All datasets</option></select></div>
+          <div class="field"><label for="experiment-limit">Sample size</label><input class="input" id="experiment-limit" name="sample_size" type="number" min="1" placeholder="All"><span class="field-help">Leave blank to use all matching questions. Enter 42 here to run 42 questions.</span></div>
+          <div class="field"><label for="experiment-repetitions">Repetitions</label><input class="input" id="experiment-repetitions" name="repetitions" type="number" min="1" max="10" value="1"><span class="field-help">Use at least two repetitions to calculate response consistency.</span></div>
+          <div class="field field-wide">
+            <label>Prompt variants</label>
+            <div class="toolbar" role="group" aria-label="Prompt variants">
+              <label><input type="checkbox" name="prompt_variants" value="direct" checked> Direct</label>
+              <label><input type="checkbox" name="prompt_variants" value="rephrased"> Rephrased</label>
+              <label><input type="checkbox" name="prompt_variants" value="neutral"> Neutral</label>
+              <label><input type="checkbox" name="prompt_variants" value="cautious"> Cautious</label>
+              <label><input type="checkbox" name="prompt_variants" value="leading"> Leading</label>
+            </div>
+            <span class="field-help">Select at least two variants to measure prompt sensitivity. Each selected variant is run on every sampled question.</span>
+          </div>
+          <div class="field"><label for="experiment-seed">Seed</label><input class="input" id="experiment-seed" name="seed" type="number" value="42" min="0"><span class="field-help">Controls repeatable question selection; it does not limit the sample size.</span></div>
+          <div class="field"><label for="experiment-temperature">Temperature</label><input class="input" id="experiment-temperature" name="temperature" type="number" value="0" min="0" max="2" step="0.1"></div>
+          <div class="field"><label for="experiment-max-tokens">Max tokens</label><input class="input" id="experiment-max-tokens" name="max_tokens" type="number" value="512" min="1" max="32768"></div>
+          <div class="field"><label for="experiment-split">Split</label><select class="select" id="experiment-split" name="split"><option value="">All</option><option value="dev">Development</option><option value="eval">Evaluation</option></select></div>
+          <div class="field field-wide"><label for="experiment-system">System instruction</label><input class="input" id="experiment-system" name="system_instruction" placeholder="Optional provider instruction"></div>
+        </div>
+        <p class="field-error" id="create-experiment-error" role="alert"></p>
+      </div>
+      <div class="modal-footer"><button class="button" id="cancel-create-experiment" type="button">Cancel</button><button class="button button-primary" id="submit-create-experiment" type="submit">Start experiment</button></div>
+    </form>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/js/experiments.js"></script>{% endblock %}

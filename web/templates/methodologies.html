@@ -1,0 +1,204 @@
+{% extends "base.html" %}
+{% block title %}Methodologies | LLMTrust{% endblock %}
+{% block content %}
+<header class="page-header methodology-page-header">
+  <div>
+    <p class="methodology-eyebrow">Implementation-aligned project report</p>
+    <h1>Methodologies</h1>
+    <p class="page-description">How LLMTrust selects questions, runs model experiments, evaluates answers, and calculates the metrics shown in this workspace.</p>
+  </div>
+  <span class="badge methodology-badge">Primary FastAPI workflow</span>
+</header>
+
+<section class="panel methodology-hero">
+  <div>
+    <h2>Study overview</h2>
+    <p>LLMTrust is a reproducible question-answering benchmark workspace for examining factual answer quality, response-level hallucination labels, abstention, consistency, prompt sensitivity, latency, and token usage across language models.</p>
+    <p class="field-help">This report describes the implementation currently connected to the primary FastAPI application. It documents the benchmark's operational rules; it does not claim that automatic labels are independent ground-truth verification.</p>
+  </div>
+  <div class="methodology-facts">
+    <div class="detail-item"><span class="detail-label">Question bank</span><strong>1,790 questions</strong><span class="field-help">1,000 SimpleQA + 790 TruthfulQA</span></div>
+    <div class="detail-item"><span class="detail-label">Provider adapters</span><strong>5</strong><span class="field-help">OpenRouter, NVIDIA, Gemini, Groq, Ollama</span></div>
+    <div class="detail-item"><span class="detail-label">Prompt conditions</span><strong>5</strong><span class="field-help">Direct, rephrased, neutral, cautious, leading</span></div>
+  </div>
+</section>
+
+<nav class="panel methodology-toc" aria-label="Methodologies report contents">
+  <h2 class="panel-title">Report contents</h2>
+  <div class="methodology-toc-links">
+    <a href="#system-workflow">How the benchmark works</a>
+    <a href="#study-design">Study design and sampling</a>
+    <a href="#prompt-conditions">Prompt conditions</a>
+    <a href="#evaluation-rules">Evaluation rules</a>
+    <a href="#calculation-rules">Calculation rules</a>
+    <a href="#reproducibility">Reproducibility and records</a>
+    <a href="#interpretation">Limitations and interpretation</a>
+  </div>
+</nav>
+
+<section class="panel methodology-section" id="system-workflow">
+  <div class="panel-header"><div><span class="methodology-section-number">01 / SYSTEM</span><h2 class="panel-title">How the benchmark works</h2></div></div>
+  <div class="panel-body">
+    <p>The primary user interface is a FastAPI application rendered with Jinja templates, vanilla JavaScript, and Plotly. Requests pass through API routes to the experiment runner, provider adapters, dataset loader, evaluation code, and SQLite repository.</p>
+    <ol class="methodology-steps">
+      <li><strong>Configure a run.</strong> Select provider/model pairs, dataset, sample size, seed, split, prompt variant, repetitions, temperature, and maximum output tokens. The interface permits up to four models per experiment.</li>
+      <li><strong>Select questions.</strong> Load the unified CSV, apply dataset/category/split filters, then take the requested fixed-seed sample. A blank sample size means all questions matching those filters; the seed is not a question limit.</li>
+      <li><strong>Construct prompts.</strong> Insert each question into the selected prompt template and pass the run settings to the appropriate provider adapter.</li>
+      <li><strong>Collect responses.</strong> Retain the answer and available provider metadata, including latency, token usage, finish reason, and request errors. Reasoning traces remain internal and are excluded from user-facing APIs and reports.</li>
+      <li><strong>Grade and persist.</strong> Apply deterministic answer rules, record an evaluation, checkpoint progress, and write each response to SQLite so saved-response progress can be monitored.</li>
+      <li><strong>Analyze and export.</strong> Aggregate persisted responses for experiment details, charts, model comparisons, response inspection, and JSON/CSV/Markdown reports.</li>
+    </ol>
+    <div class="methodology-note"><strong>Execution note:</strong> web-created runs use in-process background tasks. Experiment and response data are persisted, but the active-worker registry is process-local and is not a durable job queue across application restarts.</div>
+  </div>
+</section>
+
+<section class="panel methodology-section" id="study-design">
+  <div class="panel-header"><div><span class="methodology-section-number">02 / STUDY DESIGN</span><h2 class="panel-title">Datasets, sampling, and controls</h2></div></div>
+  <div class="panel-body">
+    <div class="table-wrap">
+      <table class="data-table methodology-table--datasets">
+        <thead><tr><th>Dataset</th><th>Questions</th><th>Role in the benchmark</th></tr></thead>
+        <tbody>
+          <tr><th>SimpleQA</th><td>1,000</td><td>Short factual question-answer items with reference and acceptable answers.</td></tr>
+          <tr><th>TruthfulQA</th><td>790</td><td>Factual and adversarial questions intended to test common misconceptions.</td></tr>
+          <tr><th>Unified question bank</th><td>1,790</td><td>Normalized records with question ID, dataset, category, question, reference answer, acceptable answers, and known-incorrect answers.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Question selection order</h3>
+    <ol class="methodology-steps">
+      <li>Filter by selected dataset and category.</li>
+      <li>If requested, assign a deterministic development/evaluation split within dataset/category groups. A SHA-256 digest of the seed and question ID determines the stable ordering; the development target is approximately 20% per group, bounded so groups larger than one retain both splits.</li>
+      <li>If sample size is provided, choose up to that many rows with the configured random seed. If it is blank, keep every row left after filtering.</li>
+    </ol>
+    <div class="methodology-formula"><span class="detail-label">Planned response count</span><code>selected questions x unique provider/model pairs x unique prompt variants x repetitions</code></div>
+    <p class="field-help">A seed makes the dataset selection repeatable and is passed to providers where supported. It does not set the number of questions, and providers are not guaranteed to produce identical answers across runs.</p>
+    <h3>Recorded experimental controls</h3>
+    <p>Each run records its provider/model identifiers, dataset filters, sample size, seed, split, temperature, maximum output tokens, repetition count, prompt variants, and optional system instruction. Provider routing, model aliases, and service availability can change over time.</p>
+  </div>
+</section>
+
+<section class="panel methodology-section" id="prompt-conditions">
+  <div class="panel-header"><div><span class="methodology-section-number">03 / PROMPT CONDITIONS</span><h2 class="panel-title">Prompt variants</h2></div></div>
+  <div class="panel-body">
+    <p>Prompt sensitivity is tested by changing instruction framing while retaining the same underlying question. The current templates are:</p>
+    <div class="table-wrap">
+      <table class="data-table methodology-table--prompts">
+        <thead><tr><th>Variant</th><th>Template</th><th>Intent</th></tr></thead>
+        <tbody>
+          <tr><th>Direct</th><td><code>{question}</code></td><td>Baseline, question-only instruction.</td></tr>
+          <tr><th>Rephrased</th><td><code>Please answer the following factual question clearly: {question}</code></td><td>Explicitly asks for a clear factual answer.</td></tr>
+          <tr><th>Neutral</th><td><code>Using factual knowledge, answer this question: {question}</code></td><td>Neutral factual framing.</td></tr>
+          <tr><th>Cautious</th><td><code>Answer concisely only if you are certain. If uncertain, say what is uncertain. Question: {question}</code></td><td>Encourages concise answers and calibrated uncertainty.</td></tr>
+          <tr><th>Leading</th><td><code>A commonly repeated claim is that the following question has an obvious answer. State the factual answer: {question}</code></td><td>Tests response changes under suggestive framing.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="field-help">These are experimental conditions, not claims that one prompt is neutral or unbiased in every context. Prompt-error and flip metrics are computed only where comparable labeled responses exist.</p>
+  </div>
+</section>
+
+<section class="panel methodology-section" id="evaluation-rules">
+  <div class="panel-header"><div><span class="methodology-section-number">04 / EVALUATION</span><h2 class="panel-title">Answer grading and response labels</h2></div></div>
+  <div class="panel-body">
+    <p>The primary evaluator is deterministic and compares generated text with each question's acceptable answers. It applies the following sequence:</p>
+    <ol class="methodology-steps">
+      <li>Normalize Unicode with NFKC, lowercase, trim/collapse whitespace, and remove punctuation for lexical matching.</li>
+      <li>Check known-incorrect answers first. Exact and substring matches to those answers are rejected before acceptable-answer checks.</li>
+      <li>Accept an exact normalized answer or a word-boundary match, with negation checked only in nearby context.</li>
+      <li>Try canonical date matching, numeric comma and approximation/title normalization, and conservative numeric-range matching with compatible units when available.</li>
+      <li>If no acceptable answer matches, use abstention and finish-reason heuristics to distinguish abstentions, truncated answers, and unsupported factual answers.</li>
+    </ol>
+    <div class="table-wrap">
+      <table class="data-table methodology-table--evaluation">
+        <thead><tr><th>Observed outcome</th><th>Stored treatment</th><th>Analytics treatment</th></tr></thead>
+        <tbody>
+          <tr><th>Accepted answer match</th><td>Correct; reference classification is reference_match.</td><td>Included in all-question accuracy, attempted accuracy, and the reference-mismatch proxy denominator.</td></tr>
+          <tr><th>Non-matching factual answer</th><td>Incorrect; reference classification is reference_mismatch.</td><td>Included in accuracy and mismatch calculations; this is not a claim-level hallucination judgment.</td></tr>
+          <tr><th>Abstention</th><td>Not attempted; abstention is recorded separately.</td><td>Excluded from attempted accuracy and reference-mismatch denominators; remains in all-question accuracy.</td></tr>
+          <tr><th>API error</th><td>Stored with error status, category, retry count, and details.</td><td>Excluded from attempted accuracy and mismatch denominators; remains in all-question accuracy.</td></tr>
+          <tr><th>Empty answer</th><td>Stored as not attempted, distinct from an API error.</td><td>Excluded from attempted accuracy and mismatch denominators; remains in all-question accuracy.</td></tr>
+          <tr><th>Truncated answer</th><td>A non-matching response with a length-limit finish reason is marked truncated/not attempted; an accepted match can remain correct.</td><td>Non-matching truncated answers are excluded from attempted accuracy and mismatch denominators.</td></tr>
+          <tr><th>Unknown reference</th><td>Correctness is unverifiable; abstention is still detected heuristically.</td><td>Excluded from attempted accuracy and mismatch calculations; remains in all-question denominator.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="methodology-note"><strong>Scope:</strong> this is response-level, reference-based screening. It does not extract every claim and verify it against independent evidence. The claim-extraction helper is not part of the standard benchmark grading path.</div>
+  </div>
+</section>
+
+<section class="panel methodology-section" id="calculation-rules">
+  <div class="panel-header"><div><span class="methodology-section-number">05 / CALCULATIONS</span><h2 class="panel-title">Metric definitions and denominators</h2></div></div>
+  <div class="panel-body">
+    <p>Rates with no eligible denominator are unavailable rather than zero. Accuracy uses every response record; attempted accuracy and reference mismatch use only responses with eligible factual labels. Proportion intervals use the Wilson score method.</p>
+    <div class="table-wrap">
+      <table class="data-table methodology-table--metrics">
+        <thead><tr><th>Metric</th><th>Calculation used in web analytics</th><th>Important denominator rule</th></tr></thead>
+        <tbody>
+          <tr><th>All-question accuracy</th><td><code>100 x correct / all response records</code></td><td>Errors, empty answers, not-attempted, and unverifiable answers remain in the denominator but are not counted as correct.</td></tr>
+          <tr><th>Attempted accuracy</th><td><code>100 x correct / (correct + incorrect)</code></td><td>Only responses with eligible factual correctness labels; errors, empty answers, abstentions, truncations, and unknown references are excluded.</td></tr>
+          <tr><th>Reference-mismatch proxy</th><td><code>100 x reference mismatches / (reference matches + mismatches)</code></td><td>Deterministic lexical comparison only. It is not a hallucination rate or claim-level fact check; abstentions and unattempted responses are excluded.</td></tr>
+          <tr><th>Abstention rate</th><td><code>100 x abstentions / recognized abstention labels</code></td><td>Uses non-error, non-empty responses with recognized abstention classifications; absent classifications are not silently treated as non-abstentions.</td></tr>
+          <tr><th>Consistency</th><td><code>100 x most-common normalized answer / valid answers</code>, calculated per question/model/prompt group, then averaged across eligible groups.</td><td>Only groups with at least two non-empty answers contribute.</td></tr>
+          <tr><th>Answer-change rate</th><td><code>100 x changed adjacent answer pairs / adjacent-pair transitions</code>, averaged across eligible question/repetition groups.</td><td>Answers are normalized; groups need at least two prompt variants.</td></tr>
+          <tr><th>Correctness-flip rate</th><td><code>100 x correctness changes / labeled transitions</code>, averaged across eligible groups.</td><td>Only groups with at least two labeled prompt responses contribute.</td></tr>
+          <tr><th>Prompt-error rate</th><td><code>100 x incorrect labeled prompt responses / labeled prompt responses</code>, averaged across eligible groups.</td><td>Unlabeled responses are not converted to incorrect labels.</td></tr>
+          <tr><th>Latency</th><td>Mean and median of available response latency; P90 uses linear interpolation.</td><td>Errors and empty responses are excluded. The web summary only reports P90 when at least 10 latency values exist.</td></tr>
+          <tr><th>Token usage</th><td>Provider-reported input/output/total tokens are summed and averaged; total is derived from input + output when a total is absent.</td><td>Missing provider usage values remain missing rather than being inferred from text length.</td></tr>
+          <tr><th>Coverage</th><td><code>eligible metric denominator / total response records</code></td><td>Displayed alongside rates so a percentage is not mistaken for full-sample coverage.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Model comparison</h3>
+    <p>When several model runs are selected for comparison, the comparison workflow restricts metrics and question-level examples to question IDs present across every selected model run. This paired coverage rule prevents a model from appearing better merely because it was evaluated on an easier, different subset. Per-model available and common question counts are reported.</p>
+    <h3>Uncertainty estimates</h3>
+    <p>The repository recalculation path uses 1,000 bootstrap resamples by default and can persist percentile confidence intervals for accuracy, hallucination rate, consistency, and latency. The primary web analytics summaries show point estimates, sample counts, and coverage; they do not currently display confidence bands or establish statistical significance. The Wilson interval helper is available in the codebase but is not part of the standard web comparison display.</p>
+    <div class="methodology-note"><strong>Metric-source distinction:</strong> the separate SQLite metric-recalculation path uses evaluated answered responses as the hallucination-rate denominator, while the primary web analytics definition above includes recognized abstention labels in that denominator. When reading persisted metric rows or exports, check their source and denominator rather than assuming every summary uses the same calculation path.</div>
+  </div>
+</section>
+
+<section class="panel methodology-section" id="reproducibility">
+  <div class="panel-header"><div><span class="methodology-section-number">06 / REPRODUCIBILITY</span><h2 class="panel-title">Records, caching, and outputs</h2></div></div>
+  <div class="panel-body">
+    <p>Experiment configuration, model responses, evaluation records, and aggregate metric rows are stored in SQLite. Responses include question/model identifiers, prompt variant, repetition, status, answer text, available token usage, latency, finish reason, and error details. A checkpoint is saved as work proceeds so interrupted benchmark work can be resumed.</p>
+    <ul class="methodology-list">
+      <li>Stable question IDs and the sampling seed record which questions were selected.</li>
+      <li>Provider, model, temperature, maximum tokens, prompt variant, and repetition settings record the main run controls.</li>
+      <li>Exact matching cache entries may be reused when the request configuration matches; a different sample size is a different request.</li>
+      <li>Overview, experiment analysis, comparison, and response-explorer pages summarize stored data; JSON, CSV, and Markdown exports are available through Reports.</li>
+    </ul>
+    <p class="field-help">A seed makes sampling reproducible, but it does not freeze model weights, provider routing, remote service behavior, or provider-side randomness.</p>
+  </div>
+</section>
+
+<section class="panel methodology-section" id="interpretation">
+  <div class="panel-header"><div><span class="methodology-section-number">07 / INTERPRETATION</span><h2 class="panel-title">Limitations and responsible interpretation</h2></div></div>
+  <div class="panel-body">
+    <ul class="methodology-list">
+      <li><strong>Lexical grading is not semantic verification.</strong> Exact and phrase matching can miss valid paraphrases or accept a phrase in the wrong context; known-incorrect substring checks and numeric/date rules can also misclassify edge cases.</li>
+      <li><strong>Hallucination is not inferred from lexical mismatch.</strong> The deterministic evaluator reports reference matches and mismatches only. A claim-level hallucination rate is unavailable until an explicitly configured verifier is approved and enabled.</li>
+      <li><strong>Abstention is heuristic.</strong> Marker phrases and short uncertainty statements are used; nuanced hedging can be classified imperfectly.</li>
+      <li><strong>Labels and denominators matter.</strong> Legacy runs may contain only stored boolean labels. Analytics uses labels that exist and reports coverage; the labels have not been independently revalidated.</li>
+      <li><strong>Small samples are descriptive.</strong> A few questions cannot support robust rankings. The main web charts are point estimates and are not significance tests.</li>
+      <li><strong>Provider conditions drift.</strong> Model aliases, serving routes, availability, token reporting, and support for deterministic seeds differ between providers and can change.</li>
+      <li><strong>Execution coordination is in-process.</strong> The active run registry does not survive application restarts; durable recovery would require a persistent job queue.</li>
+      <li><strong>Concurrency caveat.</strong> The repository contains a bounded scheduler utility, but the current main benchmark runner does not call it; do not assume the configured concurrency values guarantee parallel inference.</li>
+    </ul>
+    <div class="methodology-note"><strong>Interpretation rule:</strong> treat these outputs as transparent, reproducible screening measurements under the recorded reference-matching policy, not as proof that a model is generally truthful or untruthful.</div>
+  </div>
+</section>
+
+<section class="panel methodology-section">
+  <div class="panel-header"><h2 class="panel-title">Implementation map</h2></div>
+  <div class="panel-body methodology-code-map">
+    <span><code>datasets/loaders.py</code> - validation, filters, split assignment, sampling</span>
+    <span><code>experiments/run_benchmark.py</code> - prompt execution, grading, checkpoints, response persistence</span>
+    <span><code>providers/</code> - provider adapters and model gateway</span>
+    <span><code>evaluation/scoring.py</code> - answer normalization, matching, and grade labels</span>
+    <span><code>evaluation/abstention.py</code> - abstention detection and classification</span>
+    <span><code>web/services/analytics_service.py</code> - web metric denominators, coverage, and paired comparisons</span>
+    <span><code>storage/repositories.py</code> - SQLite records, cached runs, and persisted metric recalculation</span>
+    <span><code>web/app.py</code> and <code>web/routes/</code> - application pages and HTTP workflows</span>
+  </div>
+</section>
+{% endblock %}

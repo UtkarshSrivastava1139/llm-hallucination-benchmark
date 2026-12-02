@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Models | LLMTrust{% endblock %}
+{% block content %}
+<header class="page-header"><div><h1>Models</h1><p class="page-description">Provider status and verified model availability.</p></div><div class="toolbar"><button class="button" id="refresh-eligibility" type="button">Refresh eligibility</button><button class="button button-primary" id="discover-models" type="button"><i data-lucide="refresh-cw"></i> Refresh discovery</button></div></header>
+<div class="toolbar" style="margin-bottom:12px"><label class="toolbar"><input id="model-show-all" type="checkbox"> Show all models (including paid and unverified)</label><span class="field-help">Free-eligible models are shown by default.</span></div>
+<p class="text-muted" id="discovery-status" role="status" aria-live="polite"></p>
+<section class="panel"><div class="panel-header"><h2 class="panel-title">Providers</h2></div><div id="provider-list"><div class="loading">Loading providers</div></div></section>
+{% endblock %}
+{% block scripts %}<script src="/static/js/models.js"></script>{% endblock %}

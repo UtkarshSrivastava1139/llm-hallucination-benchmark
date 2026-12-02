@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}Datasets | LLMTrust{% endblock %}
+{% block content %}
+<header class="page-header"><div><h1>Datasets</h1><p class="page-description">Registry of benchmark datasets and available categories.</p></div></header>
+<section class="panel"><div id="dataset-registry"><div class="loading">Loading datasets</div></div><div id="dataset-chart" class="chart"></div></section>
+{% endblock %}
+{% block scripts %}<script src="/static/js/datasets.js"></script>{% endblock %}

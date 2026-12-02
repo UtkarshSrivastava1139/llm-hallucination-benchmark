@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Response Explorer | LLMTrust{% endblock %}
+{% block content %}
+<header class="page-header"><div><h1>Response explorer</h1><p class="page-description">Inspect generated answers alongside reference answers and evaluation metadata.</p></div></header>
+<section class="panel">
+  <div class="panel-header"><h2 class="panel-title">Responses</h2><div class="toolbar"><select class="select" id="response-experiment" aria-label="Experiment"><option value="">Select experiment</option></select><input class="input" id="response-search" type="search" placeholder="Search responses" aria-label="Search responses"></div></div>
+  <div class="panel-body"><div class="toolbar">
+    <select class="select" id="response-provider" aria-label="Provider"><option value="">All providers</option></select>
+    <select class="select" id="response-model" aria-label="Model"><option value="">All models</option></select>
+    <select class="select" id="response-status" aria-label="Request status"><option value="">All statuses</option></select>
+    <select class="select" id="response-variant" aria-label="Prompt variant"><option value="">All variants</option></select>
+    <select class="select" id="response-correctness" aria-label="Correctness">
+      <option value="">All correctness</option><option value="correct">Correct</option><option value="incorrect">Incorrect</option><option value="unverifiable">Unverifiable</option><option value="error">Evaluation error</option>
+    </select>
+    <select class="select" id="response-hallucination" aria-label="Reference classification">
+      <option value="">All classifications</option><option value="reference_mismatch">Reference mismatch</option><option value="reference_match">Reference match</option><option value="abstention">Abstention</option><option value="truncated">Truncated</option><option value="unverifiable">Unverifiable</option>
+    </select>
+  </div></div>
+  <div id="response-list"><div class="empty-state"><div class="empty-state-inner"><i data-lucide="list-tree"></i><h3>Select an experiment</h3><p>Choose a benchmark run to inspect its response-level results.</p></div></div></div>
+</section>
+<div class="modal" id="response-detail-modal" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <div class="modal-header"><h2 class="panel-title">Response detail</h2><button class="button" id="close-response-detail" type="button" aria-label="Close"><i data-lucide="x"></i></button></div>
+    <div class="modal-body" id="response-detail-body"><div class="loading">Loading response</div></div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/js/responses.js"></script>{% endblock %}

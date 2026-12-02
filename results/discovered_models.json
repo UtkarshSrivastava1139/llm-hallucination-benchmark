@@ -1,0 +1,2529 @@
+[
+    {
+        "provider": "openrouter",
+        "model_id": "upstage/solar-mini-4-5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "unknown"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "upstage/solar-pro-4-contributor",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "unknown"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "unknown"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "thinkingmachines/inkling-2-mini",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "radixark/daisyrose-27b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/pixtral-large-2502",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-4-neon",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6.2-astra-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6.2-astra",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6.2-sol-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6.2-sol",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "tencent/hy4-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen4-max",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "inclusionai/ling-3.2-flash:free",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "explicitly_free"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-4-hydrogen",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "baidu/ernie-5.5-flash-preview:free",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "explicitly_free"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "baidu/ernie-light-dt-1.0-intl",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-4-carbon",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nex-agi/nex-n2.6",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "thinkingmachines/inkling-2-small",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-fable-5.2",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta/muse-ember",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "liquid/lfm-3-1.7b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "liquid/lfm-3-1.7b:free",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "explicitly_free"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-omni-1.2-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "kt/midm-k-3.0-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-omni-1.1-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "ricursiveai/ripple-65b-preview",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "tencent/hy4",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "motif-technologies/motif-3",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-5.3-flashx-legal",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "particle-ai/particle-1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "particle-ai/particle-1:free",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "explicitly_free"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6.1-terra-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6.1-terra",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "moonshotai/kimi-k3.1-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "recursive/flint-v1.0:free",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "explicitly_free"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "minimax/minimax-m3.1-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-v4.1-flash-1017",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "elorian/glimpse",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "reflection/beam-1.0-501b-a23b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "prism-ml/ternary-bonsai-2-9b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "moondream/moondream3-preview",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "moondream/moondream3.1-9b-a2b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta/muse-spark-open",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3.5-super-vl",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3.5-super-vl:free",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "explicitly_free"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "unbiased/pareto-26.10",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~unbiased/pareto-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "unbiased/pareto-26.9",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "liquid/lfm-2.5-24b-a2b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-4-argon",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "scaledown/summarize",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "scaledown/extract",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta/muse-wonder",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "stepfun/step-5-preview",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/mistral-large-4-0",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "inclusionai/ling-3.1-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "unbiased/pareto-26.10-preview",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6.1-sol-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6.1-sol",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-sonnet-5.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "perceptron/perceptron-mk1.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "fireworks/ember-1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-5.3-prime",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.8-max-prime",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "aion-labs/aion-3.5-mini",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "aion-labs/aion-3.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "upstage/solar-mini4",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "cohere/command-a-plus",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6-luna-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6-luna",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6-sol-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6-sol",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-opus-5.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "xiaomi/mimo-v2.6-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "xiaomi/mimo-v2.6-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "x-ai/grok-4.7",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.8-omni-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "prism-ml/ternary-bonsai-2-27b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-5.3-flashx",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~deepseek/deepseek-pro-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~deepseek/deepseek-flash-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "inference-net/schematron-v2-turbo",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "inference-net/schematron-v2-small",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~openai/gpt-astra-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~openai/gpt-sol-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~openai/gpt-terra-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~openai/gpt-luna-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "sakana/fugu-ultra-v2",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "sakana/fugu-max",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "inclusionai/ling-3.0-flash-vl",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-v4.1-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nex-agi/nex-n2.5-mini",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nex-agi/nex-n2.5-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6-astra",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-6-astra-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.8-max-0902",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta/muse-spark-1.3",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-3.8-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-fable-5.1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "ibm-granite/granite-4.2-8b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "tencent/hy4-preview",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~z-ai/glm-flash-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.8-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-5.3-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-v4-flash-vision-exp",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "tencent/hy-mt2-1.8b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "tencent/hy-mt2-30b-a3b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~z-ai/glm-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "tencent/hy-mt2-7b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-5.3",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.8-27b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-3.7-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "bytedance-seed/seed-2-1-turbo",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.8-2.4t-a95b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-v4-pro-0813",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "x-ai/grok-4.6",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3.5-lightning",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3.5-lightning:free",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "explicitly_free"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "upstage/solar-pro4",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta/muse-glimmer-30b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "inclusionai/ling-3.0-tiny",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta/muse-spark-1.2",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~deepseek/deepseek-v4-flash-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-v4-flash-0731",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "thinkingmachines/inkling-small",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.7-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-opus-5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "inclusionai/ling-3.0-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-3.6-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-3.5-flash-lite",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "thinkingmachines/inkling",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "moonshotai/kimi-k3",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta/muse-spark-1.1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.6-luna-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.6-luna",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.6-terra-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.6-terra",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.6-sol-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.6-sol",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "x-ai/grok-4.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~x-ai/grok-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "aion-labs/aion-3.0-mini",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "aion-labs/aion-3.0",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "tencent/hy3",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-sonnet-5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "sakana/fugu-ultra",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-5.2",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "moonshotai/kimi-k2.7-code",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~anthropic/claude-fable-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-fable-5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "explicitly_free"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.7-plus",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "minimax/minimax-m3",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "stepfun/step-3.7-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-opus-4.8",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.7-max",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-3.5-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "perceptron/perceptron-mk1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-3.1-flash-lite",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-chat-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "x-ai/grok-4.3",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/mistral-medium-3-5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "explicitly_free"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~anthropic/claude-haiku-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~openai/gpt-mini-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~google/gemini-pro-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~moonshotai/kimi-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~google/gemini-flash-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~anthropic/claude-sonnet-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.5-plus-20260420",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.6-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.6-35b-a3b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.6-27b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.5-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-v4-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-v4-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "~anthropic/claude-opus-latest",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "moonshotai/kimi-k2.6",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-opus-4.7",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-5.1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemma-4-26b-a4b-it",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemma-4-26b-a4b-it:free",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "explicitly_free"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemma-4-31b-it",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemma-4-31b-it:free",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "explicitly_free"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.6-plus",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-5v-turbo",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "x-ai/grok-4.20-multi-agent",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "x-ai/grok-4.20",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "rekaai/reka-edge",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "minimax/minimax-m2.7",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.4-nano",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.4-mini",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/mistral-small-2603",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-5-turbo",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3-super-120b-a12b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "bytedance-seed/seed-2.0-lite",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.5-9b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.4-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.4",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-3.1-flash-lite-preview",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "bytedance-seed/seed-2.0-mini",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.5-35b-a3b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.5-27b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.5-122b-a10b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.5-flash-02-23",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-3.1-pro-preview-customtools",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.3-codex",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "aion-labs/aion-2.0",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-3.1-pro-preview",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-sonnet-4.6",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.5-plus-02-15",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3.5-397b-a17b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "minimax/minimax-m2.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-opus-4.6",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-coder-next",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "moonshotai/kimi-k2.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "writer/palmyra-x5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-4.7-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.2-codex",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-4.7",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-3-flash-preview",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/nemotron-3-nano-30b-a3b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.2-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.2",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/devstral-2512",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "relace/relace-search",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-4.6v",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.1-codex-max",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "amazon/nova-2-lite-v1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/ministral-14b-2512",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/ministral-8b-2512",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/ministral-3b-2512",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/mistral-large-2512",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-v3.2",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-opus-4.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.1-codex",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5.1-codex-mini",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "amazon/nova-premier-v1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "perplexity/sonar-pro-search",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-haiku-4.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-vl-8b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-vl-30b-a3b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-4.6",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-sonnet-4.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-v3.2-exp",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "thedrummer/cydonia-24b-v4.1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "relace/relace-apply-3",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-vl-235b-a22b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-v3.1-terminus",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-coder-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-next-80b-a3b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nousresearch/hermes-4-405b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-chat-v3.1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-4.5v",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5-mini",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-5-nano",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-oss-120b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-oss-20b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthropic/claude-opus-4.1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/codestral-2508",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-4.5",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "z-ai/glm-4.5-air",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-235b-a22b-thinking-2507",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-coder",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "bytedance/ui-tars-1.5-7b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-2.5-flash-lite",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-235b-a22b-2507",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "morph/morph-v3-large",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "morph/morph-v3-fast",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-2.5-flash",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-2.5-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/o3-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemini-2.5-pro-preview",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-r1-0528",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-30b-a3b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-14b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen3-32b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/o3",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-4.1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-4.1-mini",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-4.1-nano",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta-llama/llama-4-maverick",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta-llama/llama-4-scout",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-chat-v3-0324",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/mistral-small-3.1-24b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemma-3-4b-it",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemma-3-12b-it",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "cohere/command-a",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "rekaai/reka-flash-3",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemma-3-27b-it",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "thedrummer/skyfall-36b-v2",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "perplexity/sonar-reasoning-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "perplexity/sonar-pro",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "perplexity/sonar-deep-research",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/mistral-saba",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "aion-labs/aion-rp-llama-3.1-8b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen2.5-vl-72b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen-plus",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/mistral-small-24b-instruct-2501",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "perplexity/sonar",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "microsoft/phi-4",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "deepseek/deepseek-chat",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "cohere/command-r7b-12-2024",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta-llama/llama-3.3-70b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "amazon/nova-lite-v1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "amazon/nova-micro-v1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "amazon/nova-pro-v1",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-4o-2024-11-20",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/mistral-large-2407",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen-2.5-coder-32b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "thedrummer/unslopnemo-12b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "anthracite-org/magnum-v4-72b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta-llama/llama-3.2-3b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "qwen/qwen-2.5-72b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "cohere/command-r-08-2024",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "cohere/command-r-plus-08-2024",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "sao10k/l3.1-euryale-70b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "sao10k/l3-lunaris-8b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-4o-2024-08-06",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta-llama/llama-3.1-70b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "meta-llama/llama-3.1-8b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/mistral-nemo",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-4o-mini",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-4o-mini-2024-07-18",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "google/gemma-2-27b-it",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-4o",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-4o-2024-05-13",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/mixtral-8x22b-instruct",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mistralai/mistral-large",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-3.5-turbo-0613",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-3.5-turbo-16k",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "mancer/weaver",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "undi95/remm-slerp-l2-13b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "gryphe/mythomax-l2-13b",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openai/gpt-4",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openrouter/auto",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openrouter/auto-code",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "typesafe/jev-router",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "nvidia/switchyard",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openrouter/auto-beta",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openrouter/fusion",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openrouter/pareto-code",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openrouter/free",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "explicitly_free"
+    },
+    {
+        "provider": "openrouter",
+        "model_id": "openrouter/bodybuilder",
+        "discovered_at": "2026-11-25T07:24:12.118930+00:00",
+        "eligibility_status": "paid"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "bigcode/starcoder2-15b",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "google/gemma-3-12b-it",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "google/gemma-3-4b-it",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "minimaxai/minimax-m3.1-flash",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "mistralai/mistral-large-4-1t-a52b",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "moonshotai/kimi-k3.1-pro",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "nvidia/cosmos-reason2-8b",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "nvidia/ising-calibration-1.5-31b",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "nvidia/nemotron-3.5-bolt-e4b",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "nvidia/riva-translate-4b-instruct-v2",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "poolside/laguna-xs-2.1",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "stepfun-ai/step-5-preview",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "nvidia",
+        "model_id": "z-ai/glm-5.3-flash",
+        "discovered_at": "2026-11-25T07:24:12.373838+00:00",
+        "eligibility_status": "free_tier"
+    },
+    {
+        "provider": "groq",
+        "model_id": "openai/gpt-oss-120b",
+        "discovered_at": "2026-11-25T07:24:12.848723+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "groq",
+        "model_id": "openai/gpt-oss-20b",
+        "discovered_at": "2026-11-25T07:24:12.848723+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "groq",
+        "model_id": "allam-2-7b",
+        "discovered_at": "2026-11-25T07:24:12.848723+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "groq",
+        "model_id": "qwen/qwen3.8-27b",
+        "discovered_at": "2026-11-25T07:24:12.848723+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-2.5-flash",
+        "display_name": "Gemini 2.5 Flash",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "createCachedContent",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-2.5-pro",
+        "display_name": "Gemini 2.5 Pro",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "createCachedContent",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemma-4-26b-a4b-it",
+        "display_name": "Gemma 4 26B A4B IT",
+        "supported_actions": [
+            "generateContent",
+            "countTokens"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemma-4-31b-it",
+        "display_name": "Gemma 4 31B IT",
+        "supported_actions": [
+            "generateContent",
+            "countTokens"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-2.5-flash-lite",
+        "display_name": "Gemini 2.5 Flash-Lite",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "createCachedContent",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-3.1-flash-lite",
+        "display_name": "Gemini 3.1 Flash Lite",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "createCachedContent",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-3.5-flash",
+        "display_name": "Gemini 3.5 Flash",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "createCachedContent",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-3.5-flash-lite",
+        "display_name": "Gemini 3.5 Flash Lite",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "createCachedContent",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-omni-flash-preview",
+        "display_name": "Gemini Omni Flash Preview",
+        "supported_actions": [
+            "generateContent",
+            "countTokens"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-3.6-flash",
+        "display_name": "Gemini 3.6 Flash",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "createCachedContent",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-3.7-flash",
+        "display_name": "Gemini 3.7 Flash",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "createCachedContent",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-3.8-flash",
+        "display_name": "Gemini 3.8 Flash",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "createCachedContent",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-4-argon",
+        "display_name": "Gemini 4 Argon",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-4-carbon",
+        "display_name": "Gemini 4 Carbon",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-4-hydrogen",
+        "display_name": "Gemini 4 Hydrogen",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/gemini-4-neon",
+        "display_name": "Gemini 4 Neon",
+        "supported_actions": [
+            "generateContent",
+            "countTokens",
+            "batchGenerateContent"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "free_but_rate_limited"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/antigravity-preview-05-2026",
+        "display_name": "Antigravity Agent Preview",
+        "supported_actions": [
+            "generateContent",
+            "countTokens"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "unknown"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/antigravity-preview-09-2026",
+        "display_name": "Antigravity Agent Preview",
+        "supported_actions": [
+            "generateContent",
+            "countTokens"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "unknown"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/antigravity-preview-latest",
+        "display_name": "Antigravity Agent Preview Latest",
+        "supported_actions": [
+            "generateContent",
+            "countTokens"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "unknown"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/deep-research-max-preview-04-2026",
+        "display_name": "Deep Research Max Preview (Apr-21-2026)",
+        "supported_actions": [
+            "generateContent",
+            "countTokens"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "unknown"
+    },
+    {
+        "provider": "gemini",
+        "model_id": "models/deep-research-preview-04-2026",
+        "display_name": "Deep Research Preview (Apr-21-2026)",
+        "supported_actions": [
+            "generateContent",
+            "countTokens"
+        ],
+        "discovered_at": "2026-11-25T07:24:13.660291+00:00",
+        "eligibility_status": "unknown"
+    }
+]

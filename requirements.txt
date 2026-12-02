@@ -1,0 +1,15 @@
+google-genai>=3.6.1
+openai>=3.58.0
+pandas>=3.1.1
+numpy>=2.5.5
+scikit-learn>=1.9.1
+python-dotenv>=1.2.4
+pytest>=9.2.0
+requests>=2.34.2
+streamlit>=1.52.0
+plotly>=6.5.0
+fastapi>=0.115.0
+uvicorn>=0.34.0
+jinja2>=3.1.0
+python-multipart>=0.0.20
+httpx>=0.28.0

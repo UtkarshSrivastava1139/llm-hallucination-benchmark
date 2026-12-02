@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Model Comparison | LLMTrust{% endblock %}
+{% block content %}
+<header class="page-header">
+  <div><h1>Model comparison</h1><p class="page-description">Compare stored model results within the same experiment and dataset.</p></div>
+</header>
+<section class="panel" style="margin-bottom:16px">
+  <div class="panel-body">
+    <div class="form-grid">
+      <div class="field field-wide"><label for="comparison-experiments">Experiments to include</label><div class="toolbar"><button class="button" id="select-all-runs" type="button">Select all runs</button><span class="field-help">Only common datasets and question IDs are compared.</span></div><select class="select" id="comparison-experiments" multiple size="5" aria-label="Select experiment runs"></select></div>
+      <div class="field"><label for="comparison-dataset">Common dataset</label><select class="select" id="comparison-dataset" aria-label="Filter dataset"><option value="">Choose dataset</option></select></div>
+      <div class="field"><label for="comparison-variant">Prompt variant</label><select class="select" id="comparison-variant" aria-label="Filter prompt variant"><option value="">All variants</option></select></div>
+      <div class="field field-wide">
+        <label for="comparison-model-search">Models <span class="text-muted">(select at least two)</span></label>
+        <div class="toolbar"><input class="input" type="search" id="comparison-model-search" placeholder="Search available models" aria-label="Search available models"><button class="button" id="select-all-models" type="button">Select first four</button></div>
+        <select class="select" id="comparison-models" multiple size="5" aria-label="Select models to compare"></select>
+      </div>
+    </div>
+    <div class="toolbar" style="margin-top:14px"><button class="button button-primary" id="load-comparison" type="button">Compare selected models</button><span class="field-help" id="comparison-status" role="status" aria-live="polite">Choose an experiment to load available results.</span></div>
+  </div>
+</section>
+<section class="panel" style="margin-bottom:16px">
+  <div class="panel-header"><h2 class="panel-title">Metric comparison</h2></div>
+  <div id="comparison-table"><div class="empty-state"><div class="empty-state-inner"><h3>Select an experiment</h3><p>Choose models with compatible results to compare stored metrics.</p></div></div></div>
+</section>
+<section class="grid-2">
+  <div class="panel"><div class="panel-header"><h2 class="panel-title">Accuracy</h2></div><div id="accuracy-chart" class="chart"></div></div>
+  <div class="panel"><div class="panel-header"><h2 class="panel-title">Reference-mismatch proxy</h2></div><div id="reference-mismatch-chart" class="chart"></div></div>
+  <div class="panel"><div class="panel-header"><h2 class="panel-title">Consistency</h2></div><div id="consistency-chart" class="chart"></div></div>
+  <div class="panel"><div class="panel-header"><h2 class="panel-title">Prompt answer-change rate</h2></div><div id="sensitivity-chart" class="chart"></div></div>
+  <div class="panel"><div class="panel-header"><h2 class="panel-title">Latency</h2></div><div id="latency-chart" class="chart"></div></div>
+  <div class="panel"><div class="panel-header"><h2 class="panel-title">Token usage</h2></div><div id="token-chart" class="chart"></div></div>
+</section>
+<section class="panel" style="margin-top:16px">
+  <div class="panel-header"><h2 class="panel-title">Response comparison</h2><select class="select" id="comparison-question" aria-label="Select a common question"><option value="">No questions available</option></select></div>
+  <div class="panel-body" id="comparison-responses"><div class="empty-state"><div class="empty-state-inner"><h3>Choose at least two models</h3><p>Common question responses will appear here.</p></div></div></div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/js/comparison.js"></script><script src="/static/js/charts.js"></script>{% endblock %}
