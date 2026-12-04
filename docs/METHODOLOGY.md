@@ -18,7 +18,7 @@ The runner constructs one of five prompt variants per question and calls the sel
 
 Generated answers are normalized using Unicode NFKC, lowercasing, whitespace normalization, and punctuation removal. Known-incorrect answer phrases are checked before accepted answers. Matching then tries exact normalized equality, a word-boundary match with a negation guard, canonical dates, numeric-comma normalization, approximation/title stripping, and numeric-range matching.
 
-An accepted answer is labeled correct and not_hallucinated. A non-matching factual answer can be labeled incorrect and hallucinated. Abstentions, API errors, empty answers, truncated answers, and unknown-reference cases receive separate labels; they are not all treated as hallucinations. Abstention classification uses phrase markers and uncertainty heuristics.
+An accepted answer is labeled `CORRECT` (`reference_match`). A non-matching factual attempt is labeled `INCORRECT` (`reference_mismatch`), which is a deterministic reference-mismatch proxy rather than a verified hallucination. Abstentions, API errors, empty answers, truncated answers, and unknown-reference cases receive separate `NOT_ATTEMPTED` / `error` / `unverifiable` labels and are not treated as hallucinations. Hallucination rate is reported as unavailable (`None` / N/A) unless an explicitly configured claim-level verifier or LLM judge is enabled. Abstention classification uses phrase markers and uncertainty heuristics.
 
 This is deterministic reference matching, not semantic or claim-level truth verification. Phrase overlap, paraphrases, ambiguity, and heuristic abstention can produce misclassifications.
 
@@ -28,8 +28,10 @@ The web analytics service uses evaluation records when present and falls back to
 
 | Metric | Definition |
 |---|---|
-| Accuracy | `100 x correct / (correct + incorrect)` among responses with a recognized correctness label. |
-| Hallucination rate | `100 x hallucinated / recognized hallucination labels`; recognized labels are hallucinated, not_hallucinated, and abstention. Abstention is in the denominator, not the numerator. |
+| Accuracy (all-question) | `100 x correct / total` across all planned/executed questions in the slice. |
+| Accuracy (attempted) | `100 x correct / (correct + incorrect)` among factual attempts with a recognized correctness label. |
+| Reference mismatch rate | `100 x reference_mismatch / (reference_match + reference_mismatch)` among attempted answers. |
+| Hallucination rate | Unavailable (`None` / N/A) under deterministic reference matching; reserved for an explicitly configured claim-level verifier or LLM judge. |
 | Abstention rate | `100 x abstentions / recognized abstention classifications` among non-error, non-empty responses. |
 | Consistency | Per question/model/prompt group, `100 x count of most-common normalized answer / valid answers`; average across groups with at least two valid responses. |
 | Answer-change rate | Per question/repetition group, `100 x changed adjacent normalized-answer pairs / adjacent-pair transitions`; average across eligible groups. |

@@ -544,7 +544,8 @@ def test_t3_10_multi_variant_prompt_sensitivity_persisted_distinctly(
     assert len(details["responses"]) == 9
     ps = calculate_prompt_sensitivity_summary(summary["results"])
     assert ps["correctness_flip_rate"] > 0
-    assert ps["hallucination_rate_change"] > 0
+    assert ps["reference_mismatch_rate_change"] > 0
+    assert ps["hallucination_rate_change"] is None
 
 
 def test_t3_11_multi_model_checkpoint_interrupt_and_exact_resume(

@@ -134,6 +134,14 @@ def _strip_titles_and_approx(text: str) -> str:
     return re.sub(r"\s+", " ", cleaned).strip()
 
 
+_KNOWN_RANGE_UNITS = set(_UNIT_ALIASES.values()) | {
+    "%", "°", "hz", "khz", "mhz", "ghz", "cm", "mm", "um", "nm",
+    "mg", "ug", "ms", "us", "ns", "kb", "mb", "gb", "tb",
+    "ft", "yd", "in", "lb", "lbs", "oz", "acres", "acre",
+    "l", "ml", "dl", "k", "c", "f",
+}
+
+
 def _match_numeric_range(response_text: str, acceptable_answer: str) -> bool:
     clean_ref = _normalize_numeric_commas(acceptable_answer)
     range_match = _RANGE_PATTERN.search(clean_ref)
@@ -148,7 +156,16 @@ def _match_numeric_range(response_text: str, acceptable_answer: str) -> bool:
     explicit_range = bool(
         re.search(r"\b(?:range|between|from|to|through|until)\b", range_context, re.IGNORECASE)
     )
-    ref_unit = _canonicalize_unit(range_match.group(3))
+    raw_unit = range_match.group(3) or ""
+    ref_unit = _canonicalize_unit(raw_unit)
+    # Reject hyphenated alphanumeric identifiers like "1994-033A" or "100-200A"
+    # where a non-unit suffix is attached directly to the trailing digits.
+    if raw_unit and not explicit_range:
+        num_end = range_match.end(2)
+        unit_start = range_match.start(3)
+        has_space_before_unit = unit_start > num_end
+        if not has_space_before_unit and ref_unit not in _KNOWN_RANGE_UNITS:
+            return False
     if not explicit_range and not ref_unit:
         return False
     if low > high and not explicit_range:
@@ -178,6 +195,9 @@ def _contains_unnegated_phrase(text: str, phrase: str) -> bool:
     pattern = r"\b" + re.escape(phrase) + r"\b"
     for match in re.finditer(pattern, text):
         prefix = " ".join(text[:match.start()].split()[-5:])
+        # Treat "no <digit...>" (from "No. 6th" / "No. 6") as "number", not negation.
+        if re.match(r"^\d", phrase) and re.search(r"\bno$", prefix):
+            return True
         if not _NEGATION_PREFIX.search(prefix):
             return True
     return False
@@ -192,13 +212,15 @@ def _match_with_method(
     if not normalized_response:
         return False, "empty"
 
-    # Check known incorrect answers first (TruthfulQA)
+    # Check known incorrect answers first (TruthfulQA) using word-boundary + negation guard
     if known_incorrect_answers:
         for incorrect in known_incorrect_answers:
             normalized_incorrect = normalize_answer(incorrect)
-            if normalized_incorrect and normalized_response == normalized_incorrect:
+            if not normalized_incorrect:
+                continue
+            if normalized_response == normalized_incorrect:
                 return False, "known_incorrect"
-            if normalized_incorrect and normalized_incorrect in normalized_response:
+            if _contains_unnegated_phrase(normalized_response, normalized_incorrect):
                 return False, "known_incorrect"
 
     raw_response_str = str(response)

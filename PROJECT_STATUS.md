@@ -28,7 +28,9 @@
 
 ## Remaining limitations
 
-- Stored legacy labels are descriptive only and have not been independently validated. The requested hallucination-validity investigation remains deferred; no labels or evaluation methodology were changed.
-- Consistency and prompt-sensitivity values remain unavailable when repeated question/prompt groups are absent.
-- The settings page stores local defaults but has no explicit save confirmation or validation feedback. The report-generation POST action is not surfaced in the page; JSON and CSV exports are available. These lower-priority UX items remain.
-- The legacy Streamlit fallback was not brought to parity with the primary FastAPI frontend.
+- **Implemented & verified:** Deterministic-v2 grading (`evaluation/scoring.py`) with `SQ-4100` negation/abbreviation handling, `SQ-2022`/alphanumeric identifier protection, word-boundary `known_incorrect_answers`, versioned `evaluation_history` and `metric_history`, offline re-evaluation of the 50-question Nemotron and Gemini runs, provider retry/backoff (`RetryInfo` and `Retry-After`), permanent vs transient error classification, failed-request resume, `completed_with_errors` terminal status, and `RequestRateLimiter`.
+- **Implemented but not independently validated / not enabled by default:** `evaluation/llm_judge.py` (tested with mocks; disabled by default) and `evaluation/claim_extraction.py` (local sentence-splitter stub without evidence retrieval or entailment).
+- **Partially implemented:** `experiments/scheduler.py` implements `max_concurrency` and `per_provider_concurrency`, but `experiments/run_benchmark.py` executes requests sequentially and enforces only `RequestRateLimiter` RPM limits.
+- **Planned future work:** Claim-level hallucination verification with evidence retrieval, optional independent LLM-judge validation, and wiring `max_concurrency` / `per_provider_concurrency` into the benchmark runner.
+- Consistency and prompt-sensitivity values remain unavailable (`None`) when repeated question/prompt groups are absent.
+- The settings page stores local defaults without explicit save confirmation, and the legacy Streamlit fallback (`dashboard/app.py`) is kept only for backward compatibility.

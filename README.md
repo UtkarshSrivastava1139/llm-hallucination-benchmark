@@ -27,7 +27,7 @@ This project provides a systematic framework for benchmarking LLM hallucination 
 |---------|-------------|
 | **Multi-Provider Gateway** | Unified interface for OpenRouter, NVIDIA NIM, Gemini, Groq, and Ollama with automatic retry, rate-limit backoff, and error classification |
 | **Standardized Datasets** | SimpleQA (1,000 factual questions) + TruthfulQA (790 adversarial questions) = 1,790 curated benchmark questions |
-| **6 Evaluation Metrics** | Accuracy, Hallucination Rate, Consistency, Prompt Sensitivity, Latency, Token Usage |
+| **Evaluation Metrics** | Accuracy (all-question & attempted), Reference Mismatch Proxy (Hallucination Rate reserved for claim/judge verification), Consistency, Prompt Sensitivity, Abstention, Latency, Token Usage |
 | **5 Prompt Variants** | Direct, Rephrased, Neutral, Cautious, Leading — to test prompt sensitivity |
 | **Research Workspace** | FastAPI web application with experiment workflows, Plotly analytics, model discovery, and response-level inspection |
 | **Result Persistence** | SQLite-backed caching of all experiments, responses, evaluations, and computed metrics |
@@ -84,7 +84,7 @@ llm-hallucination-benchmark/
 │   ├── checkpoints/     # Resume checkpoints
 │   └── reports/         # Generated reports
 ├── tests/               # Test suites
-│   ├── test_benchmark_runner.py    # Core benchmark tests (9 tests)
+│   ├── test_benchmark_runner.py    # Core benchmark tests (10 tests)
 │   ├── unit/            # Unit tests
 │   ├── integration/     # Integration tests
 │   └── e2e_suite/       # End-to-end test suite (Tiers 1-4)

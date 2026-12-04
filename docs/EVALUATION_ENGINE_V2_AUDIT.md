@@ -49,8 +49,8 @@ These are baseline findings, not final v2 results. Historical metric values must
 - Request reliability changes include Gemini `RetryInfo.retryDelay` parsing, structured request metadata, retrying failed checkpoint entries, stable response replacement, and `completed_with_errors` experiment status.
 - Runs record dataset content hash, filters, seed, selected question IDs/hash, and actual dataset distribution. Reasoning traces are omitted from public response, analytics, and report payloads.
 - Explicit provider and `provider/model` RPM limits are now enforced by a shared sliding-window limiter in the benchmark runner. No account quota defaults are assumed.
-- **Still outstanding:** `max_concurrency` and `per_provider_concurrency` are not enforced; request execution remains sequential. The two stored experiments have not yet been offline re-evaluated. No provider inference or independent judge call has been made.
-- Validation in the current environment: the isolated rate-limiter suite passes (3 tests); Python compile and Pylance syntax checks pass, and Pylance reports all `_run_benchmark_legacy` call sites signature-compatible. The full runner test module could not be collected because the active Python environment lacks the `openai` package. The earlier baseline of 80 focused tests predates the latest changes.
+- **Still outstanding:** `max_concurrency` and `per_provider_concurrency` are implemented in `experiments/scheduler.py` but not yet wired into `experiments/run_benchmark.py`; request execution remains sequential (with `RequestRateLimiter` RPM limits enforced). No live provider inference or independent judge call has been made.
+- **Verified state:** Both 50-question historical experiments (Nemotron `b0325ca419a343c8935565252b6715df` and Gemini `340f73cd5327473ea0466a49ee460928`) have been offline re-evaluated under `deterministic-v2` with both `legacy` and `deterministic-v2` preserved in `evaluation_history` and `metric_history`. All unit, provider, repository, API, and end-to-end suites pass with mocked providers.
 
 ## Implementation plan and dependencies
 

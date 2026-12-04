@@ -838,8 +838,10 @@ def test_t2_f09_01_empty_dataset_slice_completes_without_zero_division(
     )
     assert summary["total"] == 0
     assert summary["answered"] == 0
-    assert summary["accuracy_percent"] == 0.0
-    assert summary["hallucination_percent"] == 0.0
+    assert summary["accuracy_percent"] is None
+    assert summary["attempted_accuracy_percent"] is None
+    assert summary["reference_mismatch_percent"] is None
+    assert summary["hallucination_percent"] is None
 
 
 def test_t2_f09_02_unsupported_prompt_variant_raises_before_api_calls(
@@ -938,7 +940,9 @@ def test_t2_f09_05_100_percent_api_failures_handled_with_zero_accuracy_division_
     assert summary["errors"] == 2
     assert summary["answered"] == 0
     assert summary["accuracy_percent"] == 0.0
-    assert summary["hallucination_percent"] == 0.0
+    assert summary["attempted_accuracy_percent"] is None
+    assert summary["reference_mismatch_percent"] is None
+    assert summary["hallucination_percent"] is None
 
 
 # =============================================================================
@@ -1350,16 +1354,18 @@ def test_t2_f13_05_all_answered_hallucinated_plus_errors_uses_answered_denominat
     from experiments.run_benchmark import summarize_results
 
     rows = [
-        {"dataset": "SimpleQA", "model_response": "Wrong", "correct": False, "hallucinated": True, "error": None}
+        {"dataset": "SimpleQA", "model_response": "Wrong", "correct": False, "reference_mismatch": True, "hallucinated": False, "error": None}
         for _ in range(5)
     ] + [
-        {"dataset": "SimpleQA", "model_response": None, "correct": False, "hallucinated": False, "error": "503"}
+        {"dataset": "SimpleQA", "model_response": None, "correct": False, "reference_mismatch": False, "hallucinated": False, "error": "503"}
         for _ in range(2)
     ]
     summary = summarize_results(rows)
     assert summary["answered"] == 5
     assert summary["errors"] == 2
-    assert summary["hallucination_percent"] == 100.0
+    assert summary["reference_mismatches"] == 5
+    assert summary["reference_mismatch_percent"] == 100.0
+    assert summary["hallucination_percent"] is None
 
 
 # =============================================================================

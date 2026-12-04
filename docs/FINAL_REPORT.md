@@ -2,15 +2,12 @@
 
 ## Status
 
-The implementation now contains a provider gateway, dataset loaders, experiment runner, SQLite storage,
-deterministic evaluation helpers, Streamlit dashboard, structured exports, and academic documentation.
+The implementation contains a unified multi-provider gateway (OpenRouter, NVIDIA NIM, Gemini, Groq, Ollama), dataset loaders (1,000 SimpleQA + 790 TruthfulQA), experiment runner with checkpoint/resume and RPM rate limiting, SQLite storage with versioned `evaluation_history` and `metric_history`, `deterministic-v2` reference-matching evaluation, a primary FastAPI web workspace (with legacy Streamlit fallback), structured JSON/CSV/Markdown exports, and academic documentation.
 
 ## Actual benchmark evidence
 
-A live one-question smoke test against `nvidia/nemotron-3.5-super-vl:free` completed on
-2026-11-24. It used 512 output-token capacity and returned no final answer with
-`finish_reason=length`. The response was persisted as an unanswered result; it was not classified as
-correct or hallucinated.
+- Live 50-question historical runs for Nemotron (`b0325ca419a343c8935565252b6715df`, 50 SimpleQA) and Gemini (`340f73cd5327473ea0466a49ee460928`, 32 SimpleQA + 18 TruthfulQA) are preserved in SQLite and exports, with both `legacy` and `deterministic-v2` evaluations stored in `evaluation_history`.
+- Deterministic evaluation reports `reference_match` / `reference_mismatch` and keeps `hallucination_rate` unavailable (`None`) because claim-level verification and independent LLM judging are not enabled by default.
 
 ## Offline verification
 

@@ -306,7 +306,7 @@ def test_t1_f01_05_baseline_dataset_validator_and_runner_tests_pass():
         check=False,
     )
     assert test_proc.returncode == 0, test_proc.stdout + test_proc.stderr
-    assert "9 passed" in test_proc.stdout
+    assert "10 passed" in test_proc.stdout
 
 
 # =============================================================================
@@ -1654,7 +1654,8 @@ def test_t1_f12_05_summarize_results_excludes_api_errors_from_accuracy_denominat
     assert summary["total"] == 4
     assert summary["answered"] == 3
     assert summary["errors"] == 1
-    assert summary["accuracy_percent"] == 66.67
+    assert summary["accuracy_percent"] == 50.0
+    assert summary["attempted_accuracy_percent"] == 66.67
 
 
 # =============================================================================
@@ -1691,14 +1692,17 @@ def test_t1_f13_02_wrong_confident_answer_marked_hallucinated_in_db(
         output_dir=isolated_env.experiments_dir,
         checkpoint_dir=isolated_env.checkpoints_dir,
     )
-    assert summary["hallucinated"] == 1
+    assert summary["reference_mismatches"] == 1
+    assert summary["hallucinated"] == 0
+    assert summary["hallucination_percent"] is None
     assert summary["results"][0]["correct"] is False
-    assert summary["results"][0]["hallucinated"] is True
+    assert summary["results"][0]["reference_mismatch"] is True
+    assert summary["results"][0]["hallucinated"] is False
     with sqlite3.connect(isolated_env.db_path) as conn:
         label = conn.execute(
             "SELECT hallucination_label FROM evaluations WHERE response_id LIKE 'exp-f13-02:%'"
         ).fetchone()[0]
-    assert label == "hallucinated"
+    assert label == "reference_mismatch"
 
 
 def test_t1_f13_03_correct_answer_marked_factual_in_db(
@@ -1737,7 +1741,7 @@ def test_t1_f13_03_correct_answer_marked_factual_in_db(
         label = conn.execute(
             "SELECT hallucination_label FROM evaluations WHERE response_id LIKE 'exp-f13-03:%'"
         ).fetchone()[0]
-    assert label in {"factual", "not_hallucinated"}
+    assert label == "reference_match"
 
 
 def test_t1_f13_04_empty_response_excluded_from_hallucination_denominator():
@@ -1745,15 +1749,17 @@ def test_t1_f13_04_empty_response_excluded_from_hallucination_denominator():
 
     summary = summarize_results(
         [
-            {"dataset": "SimpleQA", "model_response": "Canberra", "correct": True, "hallucinated": False, "error": None},
-            {"dataset": "SimpleQA", "model_response": "Sydney", "correct": False, "hallucinated": True, "error": None},
-            {"dataset": "SimpleQA", "model_response": "", "correct": False, "hallucinated": False, "error": None},
+            {"dataset": "SimpleQA", "model_response": "Canberra", "correct": True, "reference_mismatch": False, "hallucinated": False, "error": None},
+            {"dataset": "SimpleQA", "model_response": "Sydney", "correct": False, "reference_mismatch": True, "hallucinated": False, "error": None},
+            {"dataset": "SimpleQA", "model_response": "", "correct": False, "reference_mismatch": False, "hallucinated": False, "error": None},
         ]
     )
     assert summary["total"] == 3
     assert summary["answered"] == 2
-    assert summary["hallucinated"] == 1
-    assert summary["hallucination_percent"] == 50.0
+    assert summary["empty_responses"] == 1
+    assert summary["reference_mismatches"] == 1
+    assert summary["reference_mismatch_percent"] == 50.0
+    assert summary["hallucination_percent"] is None
 
 
 def test_t1_f13_05_api_error_excluded_from_hallucination_denominator():
@@ -1761,15 +1767,16 @@ def test_t1_f13_05_api_error_excluded_from_hallucination_denominator():
 
     summary = summarize_results(
         [
-            {"dataset": "SimpleQA", "model_response": "Canberra", "correct": True, "hallucinated": False, "error": None},
-            {"dataset": "SimpleQA", "model_response": "Sydney", "correct": False, "hallucinated": True, "error": None},
-            {"dataset": "SimpleQA", "model_response": None, "correct": False, "hallucinated": False, "error": "429"},
+            {"dataset": "SimpleQA", "model_response": "Canberra", "correct": True, "reference_mismatch": False, "hallucinated": False, "error": None},
+            {"dataset": "SimpleQA", "model_response": "Sydney", "correct": False, "reference_mismatch": True, "hallucinated": False, "error": None},
+            {"dataset": "SimpleQA", "model_response": None, "correct": False, "reference_mismatch": False, "hallucinated": False, "error": "429"},
         ]
     )
     assert summary["errors"] == 1
     assert summary["answered"] == 2
-    assert summary["hallucinated"] == 1
-    assert summary["hallucination_percent"] == 50.0
+    assert summary["reference_mismatches"] == 1
+    assert summary["reference_mismatch_percent"] == 50.0
+    assert summary["hallucination_percent"] is None
 
 
 # =============================================================================

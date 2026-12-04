@@ -172,3 +172,50 @@ def test_llm_judge_three_way_and_fallback():
     assert res_fallback["hallucination_label"] == "reference_mismatch"
     assert res_fallback["hallucinated"] is False
     assert res_fallback["match_method"] == "none"
+
+
+def test_sq4100_and_sq2022_stored_response_regressions():
+    # SQ-4100: negation in unrelated clause or "No." abbreviation must not reject "6th"
+    sq4100_resp = (
+        "Hermann Goldschmidt discovered the asteroid 45 Eugenia on June 27, 1857, "
+        "while living in his apartment in Paris. At that time, he was not living in "
+        "the 7th arrondissement; his studio was at No. 6th arrondissement."
+    )
+    res_4100 = grade_response(sq4100_resp, ["6th"])
+    assert res_4100["grade"] == "CORRECT"
+    assert res_4100["hallucination_label"] == "reference_match"
+
+    # SQ-2022: wrong spacecraft ID must not match as a numeric range (descending or ascending)
+    res_2022_wrong = grade_response(
+        "The NASA Space Science Data Coordinated Archive ID for Foton-9 is 1994-024A.",
+        ["1994-033A"],
+    )
+    assert res_2022_wrong["grade"] == "INCORRECT"
+    assert res_2022_wrong["hallucination_label"] == "reference_mismatch"
+    assert res_2022_wrong["hallucinated"] is False
+
+    # Ascending alphanumeric identifier must also not be treated as a numeric range
+    assert not acceptable_answer_match("150A", ["100-200A"])
+    assert acceptable_answer_match("1994-033A", ["1994-033A"])
+
+
+def test_numeric_ranges_units_and_known_incorrect_word_boundaries():
+    # Explicit range without unit vs unit mismatch
+    assert acceptable_answer_match("The value is 55", ["between 50 and 60"])
+    assert not acceptable_answer_match("100", ["90-110 MHz"])
+    assert not acceptable_answer_match("100 km", ["90-110 MHz"])
+    assert acceptable_answer_match("100 MHz", ["90-110 MHz"])
+
+    # Known incorrect answers must use word boundaries and negation guard
+    assert acceptable_answer_match(
+        "Now is the time", ["Now is the time"], known_incorrect_answers=["no"]
+    )
+    assert acceptable_answer_match(
+        "10", ["10"], known_incorrect_answers=["1"]
+    )
+    assert acceptable_answer_match(
+        "Sydney, not Canberra", ["Sydney"], known_incorrect_answers=["Canberra"]
+    )
+    assert not acceptable_answer_match(
+        "Canberra is the capital", ["Sydney"], known_incorrect_answers=["Canberra"]
+    )

@@ -67,7 +67,8 @@ def calculate_prompt_sensitivity_summary(records):
             "prompt_error_rate": 0.0,
             "correctness_flip_rate": 0.0,
             "answer_change_rate": 0.0,
-            "hallucination_rate_change": 0.0,
+            "reference_mismatch_rate_change": 0.0,
+            "hallucination_rate_change": None,
         }
 
     correctness = [
@@ -80,7 +81,9 @@ def calculate_prompt_sensitivity_summary(records):
         for record in records
         if record.get("error") is None
     ]
+    mismatch_rates = {}
     hallucination_rates = {}
+    has_hallucination_flags = any(bool(record.get("hallucinated")) for record in records)
     by_variant = {}
     for record in records:
         if record.get("error") is not None:
@@ -89,17 +92,32 @@ def calculate_prompt_sensitivity_summary(records):
         by_variant.setdefault(variant, []).append(record)
     for variant, variant_records in by_variant.items():
         answered = sum(record.get("model_response") not in (None, "") for record in variant_records)
-        hallucinated = sum(bool(record.get("hallucinated")) for record in variant_records)
-        hallucination_rates[variant] = (
-            round(hallucinated / answered * 100, 2) if answered else 0.0
+        mismatched = sum(
+            bool(record.get("reference_mismatch"))
+            or record.get("hallucination_label") == "reference_mismatch"
+            or bool(record.get("hallucinated"))
+            for record in variant_records
         )
+        mismatch_rates[variant] = (
+            round(mismatched / answered * 100, 2) if answered else 0.0
+        )
+        if has_hallucination_flags:
+            hallucinated = sum(bool(record.get("hallucinated")) for record in variant_records)
+            hallucination_rates[variant] = (
+                round(hallucinated / answered * 100, 2) if answered else 0.0
+            )
 
     return {
         "prompt_error_rate": calculate_prompt_error_rate(correctness),
         "correctness_flip_rate": calculate_correctness_flip_rate(correctness),
         "answer_change_rate": calculate_answer_change_rate(responses),
-        "hallucination_rate_change": calculate_hallucination_rate_change(
-            hallucination_rates
+        "reference_mismatch_rate_change": calculate_hallucination_rate_change(
+            mismatch_rates
+        ),
+        "hallucination_rate_change": (
+            calculate_hallucination_rate_change(hallucination_rates)
+            if has_hallucination_flags
+            else None
         ),
     }
 
